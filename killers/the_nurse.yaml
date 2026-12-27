@@ -1,0 +1,18 @@
+killer: the_nurse
+
+maps:
+  - coal_tower_1
+  - dead_dawg_saloon
+
+power_addons:
+  blacklist:
+    - campbell_s_last_breath
+    - heavy_panting
+    - jenner_s_last_breath
+    - matchbox
+    - torn_bookmark
+
+killer_perks:
+  blacklist:
+    - hex_undying
+    - scourge_hook_pain_resonance

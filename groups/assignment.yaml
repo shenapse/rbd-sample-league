@@ -1,0 +1,48 @@
+# Killers are grouped into five tiers. Each tier adds its own restrictions on top of general.yaml.
+# The order is only for display: no group overrides another.
+
+groups:
+  - slug: tier-1
+    name: { en: "Tier 1", ja: "ティア1" }
+    color: "#ef4444"
+  - slug: tier-2
+    name: { en: "Tier 2", ja: "ティア2" }
+    color: "#f97316"
+  - slug: tier-3
+    name: { en: "Tier 3", ja: "ティア3" }
+    color: "#eab308"
+  - slug: tier-4
+    name: { en: "Tier 4", ja: "ティア4" }
+    color: "#84cc16"
+  - slug: tier-5
+    name: { en: "Tier 5", ja: "ティア5" }
+    color: "#22c55e"
+
+# A killer can be in only one tier. Listing them here catches a killer that was added to a new tier
+# but not removed from the old one.
+exclusive:
+  - [tier-1, tier-2, tier-3, tier-4, tier-5]
+
+# Killers not listed here are out of the pool (see pool.yaml).
+assignments:
+  tier-1:
+    - the_nurse
+    - the_blight
+  tier-2:
+    - the_slasher
+  tier-3:
+    - the_oni
+    - the_nightmare
+    - the_mastermind
+    - the_clown
+    - the_artist
+  tier-4:
+    - the_unknown
+    - the_lich
+    - the_doctor
+    - the_demogorgon
+    - the_cenobite
+  tier-5:
+    - the_wraith
+    - the_ghost_face
+    - the_dredge

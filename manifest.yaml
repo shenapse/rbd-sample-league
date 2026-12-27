@@ -1,0 +1,18 @@
+# Identity and public presentation of this ruleset.
+schema_version: 3
+slug: sample-league
+name:
+  en: "Sample League"
+  ja: "サンプルリーグ"
+catalog_version: "2026.9.30"      # The game data this season is locked to
+description:
+  en: "A sample provided by Ready by Daylight (rbd). Five tiers, from The Nurse and The Blight in Tier 1 to The Wraith, The Ghost Face and The Dredge in Tier 5. One copy of each perk per team. Adapted, with changes, from the public rules of DBD League (DBDL) S11; not that league's official rules."
+  ja: "Ready by Daylight（rbd）が提供するサンプルです。ティア1（ナース、ブライト）からティア5（レイス、ゴーストフェイス、ドレッジ）までの5段階。同じパークはチームで1つまで。公開されている DBD League（DBDL）S11 のルールを引用し、改変したもので、同リーグの公式ルールではありません。"
+
+# What visitors can see. Without groups, players just see the flattened rules for each killer.
+visibility:
+  show_general_rules: true
+  show_groups: true
+  show_killer_overrides: true
+  show_notes_in_crafter: true    # Show the notes to players while they make a build
+  allow_data_download: true      # This is a public example, so anyone may copy it
